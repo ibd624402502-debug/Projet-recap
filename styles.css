@@ -1,0 +1,245 @@
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Formulaire */
+.formulaire {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+.formulaire h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #219a52;
+}
+
+/* Conteneur des personnages */
+.personnages-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.personnages-container h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.liste-personnages {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Carte de personnage */
+.carte-personnage {
+    background: #f8f9fa;
+    border: 3px solid;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte-personnage:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Couleurs selon la classe */
+.carte-personnage.guerrier { border-color: #e74c3c; background: #fdedec; }
+.carte-personnage.mage { border-color: #9b59b6; background: #f4ecf7; }
+.carte-personnage.archer { border-color: #27ae60; background: #eafaf1; }
+.carte-personnage.voleur { border-color: #f39c12; background: #fef9e7; }
+
+/* En-tête de carte */
+.en-tete-carte {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+.nom-personnage {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.classe-personnage {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.guerrier .classe-personnage { background: #e74c3c; color: white; }
+.mage .classe-personnage { background: #9b59b6; color: white; }
+.archer .classe-personnage { background: #27ae60; color: white; }
+.voleur .classe-personnage { background: #f39c12; color: white; }
+
+/* Statistiques */
+.statistiques {
+    margin-bottom: 20px;
+}
+
+.stat {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding: 5px 0;
+}
+
+.stat-label {
+    font-weight: bold;
+    color: #7f8c8d;
+}
+
+.stat-value {
+    font-weight: bold;
+}
+
+/* Barre de santé */
+.barre-sante {
+    height: 20px;
+    background: #ecf0f1;
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.remplissage-sante {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+/* Couleurs selon la santé */
+.sante-elevee { background: #27ae60; }
+.sante-moyenne { background: #f39c12; }
+.sante-faible { background: #e74c3c; }
+
+/* Boutons d'action */
+.boutons-action {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn-attaquer {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-soigner {
+    background: #27ae60;
+    color: white;
+}
+
+/* Message quand aucun personnage */
+.aucun-personnage {
+    text-align: center;
+    color: #7f8c8d;
+    font-style: italic;
+    padding: 40px;
+    grid-column: 1 / -1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .liste-personnages {
+        grid-template-columns: 1fr;
+    }
+    
+    .boutons-action {
+        grid-template-columns: 1fr;
+    }
+}

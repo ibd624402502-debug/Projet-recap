@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Fiches de Personnage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Générateur de Fiches de Personnage</h1>
+        
+        <!-- Formulaire de création -->
+        <form id="form-personnage" class="formulaire">
+            <h2>➕ Créer un nouveau personnage</h2>
+            
+            <div class="form-group">
+                <label for="nom">Nom du personnage:</label>
+                <input type="text" id="nom" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="classe">Classe:</label>
+                <select id="classe" required>
+                    <option value="">Choisir une classe</option>
+                    <option value="Guerrier">⚔️ Guerrier</option>
+                    <option value="Mage">🔮 Mage</option>
+                    <option value="Archer">🏹 Archer</option>
+                    <option value="Voleur">🗡️ Voleur</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="sante">Santé initiale:</label>
+                <input type="number" id="sante" value="100" min="1" max="200" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="attaque">Points d'attaque:</label>
+                <input type="number" id="attaque" value="20" min="1" max="50" required>
+            </div>
+            
+            <button type="submit">Créer le personnage</button>
+        </form>
+
+        <!-- Conteneur pour les cartes de personnage -->
+        <div class="personnages-container" id="personnages-container">
+            <h2>👥 Personnages créés</h2>
+            <div id="liste-personnages" class="liste-personnages">
+                <!-- Les cartes seront ajoutées ici dynamiquement -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
